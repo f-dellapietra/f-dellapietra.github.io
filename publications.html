@@ -1,0 +1,33 @@
+---
+layout: default
+title: Publications
+description: Publications of Francesco Della Pietra, by year and topic, with abstracts and links to journals and arXiv.
+math: true
+---
+{% assign pubs = site.data.publications %}{% assign total = pubs | size %}
+<div class="wrap" id="pubs">
+  <div class="filters" role="group" aria-label="Filter publications by topic">
+    <p>Filter by topic</p>
+    <button type="button" data-filter="" aria-pressed="true">All ({{ total }})</button>
+    {% for t in site.data.topics %}{% assign c = 0 %}{% for p in pubs %}{% if p.tags contains t %}{% assign c = c | plus: 1 %}{% endif %}{% endfor %}<button type="button" data-filter="{{ t }}" aria-pressed="false">{{ t | capitalize }} ({{ c }})</button>
+    {% endfor %}
+    <p class="summary" aria-live="polite">Showing all {{ total }} publications.</p>
+  </div>
+  {% assign groups = pubs | group_by: 'year' | sort: 'name' | reverse %}{% assign n = total %}
+  {% for g in groups %}<section class="year split">
+    <h2>{{ g.name }}</h2>
+    <div>
+    {% for p in g.items %}{% include publication.html p=p number=n full=true %}{% assign n = n | minus: 1 %}{% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+  <p class="none" hidden>No publication matches all the selected topics.</p>
+  <section class="split">
+    <h2>Other</h2>
+    <div>
+      <article class="pub"><h3>Problemi ellittici fortemente degeneri all’infinito</h3><p class="authors">F. Della Pietra</p><p class="venue">Conference proceedings, XIX Congresso UMI, Bologna, 2011</p></article>
+      <article class="pub"><h3>Existence results for some classes of nonlinear elliptic problems</h3><p class="authors">F. Della Pietra</p><p class="venue">PhD thesis, University of Naples Federico II, 2008</p><p class="refs"><a href="http://www.fedoa.unina.it/2014/1/Della_Pietra_Scienze_Matematiche.pdf">PDF</a></p></article>
+    </div>
+  </section>
+</div>
+<script src="assets/js/publications.js"></script>

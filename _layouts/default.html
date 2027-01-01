@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+{% if page.math %}<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$']], displayMath: [['$$', '$$'], ['\\[', '\\]']], tags: 'none', macros: { R: '{\\mathbb R}' } },
+  startup: { elements: ['.math'] },
+  options: { enableMenu: false }
+};
+</script>
+<script defer src="assets/js/mathjax-tex-svg.js"></script>{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="index.html">Francesco Della Pietra</a>
+    <div class="links">{% for n in site.data.nav %}{% unless n.file == 'index.html' %}<a href="{{ n.file }}"{% if page.url contains n.file %} aria-current="page"{% endif %}>{{ n.title }}</a>{% endunless %}{% endfor %}</div>
+  </div>
+</nav>
+{% if page.title %}<header class="band"><div class="wrap"><h1>{{ page.title }}</h1>{% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}</div></header>{% endif %}
+<main id="main">
+{{ content }}
+</main>
+<footer><div class="wrap">
+  <p>Dipartimento di Matematica e Applicazioni “R. Caccioppoli”, Università degli Studi di Napoli Federico II</p>
+  <p><a href="mailto:f.dellapietra@unina.it">f.dellapietra@unina.it</a></p>
+</div></footer>
+</body>
+</html>

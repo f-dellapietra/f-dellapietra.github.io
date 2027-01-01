@@ -1,0 +1,46 @@
+---
+layout: default
+math: true
+---
+<header class="hero">
+  <svg class="lines" viewBox="-135 -105 270 210" aria-hidden="true">{% include levels-domain.svg %}</svg>
+  <div class="wrap">
+    <div>
+      <h1>Francesco Della Pietra</h1>
+      <p class="lead">Full Professor of Mathematical Analysis<br>Coordinator of the Master’s Degree in Mathematics</p>
+      <p class="affil"><a href="https://www.matapp.unina.it/">Dipartimento di Matematica e Applicazioni “R. Caccioppoli”</a><br>Università degli Studi di Napoli Federico II</p>
+      <p class="chips"><a href="mailto:f.dellapietra@unina.it">f.dellapietra@unina.it</a><a href="https://f-dellapietra.github.io/cv-en/main.pdf">CV (English)</a><a href="https://f-dellapietra.github.io/cv_it/main.pdf">CV (Italian)</a></p>
+    </div>
+    <img src="assets/img/portrait.jpg" width="360" height="360" alt="Portrait of Francesco Della Pietra">
+  </div>
+</header>
+
+<section class="wrap split">
+  <h2>About</h2>
+  <div>
+    <p>I am Full Professor of Mathematical Analysis at the University of Naples Federico II, where I coordinate the Master’s Degree in Mathematics. I began my career as a researcher at the University of Molise (2008–2013) and moved to Naples in 2013; I became Associate Professor in 2018 and Full Professor in May 2026.</p>
+    <p>My research is in partial differential equations and the calculus of variations, with applications to shape optimization problems and to qualitative properties of solutions: symmetrization, sharp eigenvalue estimates and optimal insulation. See also the Naples research group <a href="https://matterofshapes.github.io/">Matter of Shapes</a>.</p>
+  </div>
+</section>
+
+<section class="wrap split">
+  <h2>Latest papers</h2>
+  <div>
+    {% for p in site.data.publications limit: 3 %}{% include publication.html p=p %}{% endfor %}
+    <p><a class="more" href="publications.html">All {{ site.data.publications | size }} publications</a></p>
+  </div>
+</section>
+
+<section class="wrap split">
+  <h2>Contact</h2>
+  <div class="two">
+    <p>Via Cintia, Monte S. Angelo<br>I-80126 Napoli, Italy<br>Tel. +39 081 675668<br><a href="mailto:f.dellapietra@unina.it">f.dellapietra@unina.it</a></p>
+    <ul class="plain">
+      <li><a href="https://www.docenti.unina.it/f.dellapietra">Teaching page, UniNa</a> (in Italian)</li>
+      <li><a href="https://arxiv.org/a/dellapietra_f_1">arXiv</a></li>
+      <li><a href="https://mathscinet.ams.org/mathscinet/search/author.html?mrauthid=805038">MathSciNet</a></li>
+      <li><a href="https://www.scopus.com/authid/detail.uri?authorId=6603501015">Scopus</a></li>
+      <li><a href="https://orcid.org/0000-0003-0324-2745">ORCID</a></li>
+    </ul>
+  </div>
+</section>

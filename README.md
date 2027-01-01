@@ -1,0 +1,9 @@
+# f-dellapietra.github.io
+
+Sito personale, pubblicato con GitHub Pages (Jekyll) dal ramo `main`. Ogni modifica salvata aggiorna il sito in un paio di minuti.
+
+- `_data/publications.yml`: elenco delle pubblicazioni. Per aggiungere un lavoro basta una voce in cima al file: numerazione, conteggi, anni, filtri e "Latest papers" della home si aggiornano da soli.
+- `_data/topics.yml`: argomenti dei filtri; `_data/nav.yml`: voci del menu.
+- `index.html`, `research.html`, `teaching.html`, `outreach.html`, `publications.html`: testi delle pagine.
+- `assets/css/style.css`: stile; `assets/img/portrait.jpg`: foto.
+- `scripts/level_sets.py`: genera la figura dei livelli (autofunzione di Dirichlet e riordinamento).

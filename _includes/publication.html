@@ -1,0 +1,9 @@
+{% assign p = include.p %}<article class="pub" data-tags="{{ p.tags | join: '|' }}">
+<h3 class="math">{% if include.number %}<span class="num">[{{ include.number }}]</span> {% endif %}{{ p.title | escape }}</h3>
+<p class="authors">{{ p.authors | escape }}</p>
+<p class="venue">{% if p.journal %}{{ p.journal | escape }}{% else %}Preprint{% endif %}</p>
+<p class="refs">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">Journal</a>{% elsif p.link %}<a href="{{ p.link | escape }}">Journal</a>{% endif %}{% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</p>
+{% if include.full %}{% if p.tags.size > 0 %}<p class="tags">{% for t in p.tags %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
+{% if p.abstract %}<button type="button" class="toggle" aria-expanded="false" aria-controls="abs-{{ include.number }}">Show abstract</button>
+<div class="abstract" id="abs-{{ include.number }}" hidden>{{ p.abstract | escape }}</div>{% endif %}{% endif %}
+</article>

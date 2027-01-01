@@ -1,0 +1,777 @@
+# Publications, newest first. To add one, copy an entry to the top and edit it.
+# Fields: title, authors, year and tags are required; journal, doi, link, arxiv,
+# abstract, preprint are optional. LaTeX goes between $...$ or \[...\].
+# When a preprint is published: delete 'preprint: true', add journal and doi, fix year.
+
+- title: 'Sharp bounds for the efficiency of the first Dirichlet eigenfunction in the plane'
+  authors: 'F. Della Pietra'
+  year: '2026'
+  preprint: true
+  arxiv: '2612.48611'
+  tags: [eigenvalues]
+  abstract: >-
+    Let $\Omega$ be a bounded domain in $\mathbb{R}^2$, and let $u>0$ be its first Dirichlet
+    eigenfunction, with $\sup_\Omega u=1$. We prove that, if $\Omega$ has at most one hole,
+    then $E(\Omega)=\frac{1}{|\Omega|}\int_\Omega u\,dx<\frac{2}{\pi}$, and that the
+    constant $2/\pi$ is optimal. This extends the Payne-Stakgold inequality for convex
+    domains. More precisely, the decreasing rearrangement $u^*$ of $u$ satisfies $0<\cos(\pi
+    r/2)-u^*(r|\Omega|)\le 2\pi(2/\pi-E(\Omega))$ for $0<r<1$. Furthermore, if $\Omega$ is
+    simply connected, then $E(\Omega)<\frac{2}{\pi}-\frac{2}{\lambda_1(\Omega)|\Omega|}$,
+    and the order of the remainder term is optimal; the value $2/\pi$ remains optimal in
+    this class, even among star-shaped domains. Finally, we give a direct proof, with an
+    explicit constant, that the supremum of $E$ among planar convex domains is strictly less
+    than $2/\pi$.
+
+- title: 'Quantitative inequalities for the mean-to-max ratio of the torsion function and for the Pólya functional'
+  authors: 'V. Amato, F. Della Pietra, N. Gavitone, R. Sannipoli'
+  year: '2026'
+  preprint: true
+  arxiv: '2612.39408'
+  tags: [torsional rigidity, eigenvalues, shape optimization]
+  abstract: >-
+    We prove quantitative versions of the sharp lower bounds for the mean-to-max ratio of
+    the torsion function and for the Pólya functional on bounded convex sets. The remainder
+    terms are powers of two geometric quantities, which measure the thickness of the set and
+    its distance from the class of tangential bodies. The exponents are optimal. As a
+    consequence, the convex sets for which either functional is close to its infimum are
+    thin and close to tangential bodies.
+
+- title: 'Kohler-Jobin inequalities for the Monge-Ampère operator'
+  authors: 'F. Della Pietra, A.L. Masiello, C. Nitsch, F. Salerno, C. Trombetti'
+  year: '2026'
+  preprint: true
+  arxiv: '2612.05349'
+  tags: [eigenvalues, torsional rigidity, symmetrization]
+  abstract: >-
+    We prove that ellipsoids maximize the Monge-Ampère eigenvalue among bounded convex
+    domains with prescribed Monge-Ampère torsional rigidity. The same result holds for the
+    best constants $\Lambda_q$, for every $1<q\le\infty$, in the Sobolev-type inequality for
+    the Monge-Ampère operator. To achieve this result, we desymmetrize, and then convexify,
+    an extremal of the ball along the torsion sublevel sets of the domain. In this way we
+    find an admissible test function on an open bounded convex set $\Omega$ that allows us
+    to compare the eigenvalues.
+
+- title: 'An optimal inequality between nonlinear eigenvalues in convex sets'
+  authors: 'F. Della Pietra'
+  year: '2026'
+  preprint: true
+  arxiv: '2610.25162'
+  tags: [eigenvalues]
+  abstract: >-
+    Let $\lambda_p(\Omega)$ be the first Dirichlet eigenvalue of the $p$-Laplacian in a
+    bounded convex open set $\Omega\subset\mathbb R^N$, $N\ge2$. We prove that
+    $p\mapsto\lambda_p(\Omega)^{1/p}/\pi_p$ is strictly decreasing, where $\pi_p^p$ is the
+    first eigenvalue on the unit interval. Consequently, for $1<q<p<\infty$, the sharp upper
+    bound for $\lambda_p(\Omega)^{1/p}/\lambda_q(\Omega)^{1/q}$ is $\pi_p/\pi_q$. This bound
+    is not attained and is approached by slabs, resolving the conjecture on the supremum
+    formulated in the plane by Parini (J. Convex Anal. 2017). The proof combines
+    log-concavity of the first eigenfunction with a vector field constructed from the
+    one-dimensional eigenfunctions. The endpoint limits recover the Hersch--Protter and
+    reverse Cheeger (or Buser) inequalities.
+
+- title: 'Asymptotic behavior of the first Robin eigenvalue of nonlinear operators'
+  authors: 'R. Barbato, F. Della Pietra, A.L. Masiello'
+  year: '2026'
+  preprint: true
+  arxiv: '2607.24488'
+  tags: [eigenvalues, Robin conditions]
+  abstract: >-
+    Let $\Omega$ be a bounded Lipschitz domain of $\mathbb R^N$, $N\geq 2$. In this paper,
+    we study the asymptotic behavior of the first Robin eigenvalue of the $p$-Laplace
+    operator as $\beta$ goes to $0$ and as $\beta$ goes to $+\infty$, deriving sharp
+    asymptotic expansions of the eigenvalue; the expansion in the Dirichlet limit
+    $\beta\to+\infty$ is obtained under the additional assumption that $\partial\Omega$ is
+    of class $C^{1,1}$.
+
+- title: 'Maximization of the efficiency of the first Dirichlet eigenfunction and improved eigenvalue inequalities'
+  authors: 'F. Della Pietra'
+  year: '2026'
+  preprint: true
+  arxiv: '2604.22410'
+  tags: [eigenvalues]
+  abstract: >-
+    We study the efficiency of the first Dirichlet eigenfunction $u$ on bounded convex
+    domains $\Omega \subset \mathbb{R}^N$, defined as the ratio between the mean value of
+    $u$ on $\Omega$ and its maximum value. By exploiting improved log-concavity estimates,
+    we establish new sharp lower bounds for the first eigenvalue $\lambda_1$ and upper
+    bounds for the efficiency in terms of the geometry of the domain, refining classical
+    inequalities by Payne, Stakgold, and Hersch. Furthermore, we investigate the asymptotic
+    behavior of the efficiency for elongating planar convex domains, making use of 1D limit
+    profiles and Schr{ö}dinger operators with convex potentials. As a main consequence of
+    our analysis, we prove that among all planar convex domains the Payne-Stakgold upper
+    bound is not optimal, and that there exists a maximizer of the efficiency.
+
+- title: 'Optimal insulation and concentration breaking for nonlinear Robin boundary value problems'
+  authors: 'F. Della Pietra, F. Oliva'
+  year: '2026'
+  journal: 'Indiana Univ. Math. J., in press'
+  arxiv: '2607.02229'
+  tags: [optimal insulation, Robin conditions, shape optimization]
+  abstract: >-
+    We consider an optimal insulation problem for a bounded domain in $\mathbb{R}^N$ driven
+    by the $p$-Laplace operator ($p>1$). We model the convective heat transfer between the
+    body and the environment, which corresponds, before insulation, to a nonlinear Robin
+    boundary value problem. Assuming the body is surrounded by a thin layer of insulating
+    material of size $\varepsilon^{\frac{1}{p-1}}$, we compute the $\Gamma$-limit of the
+    governing energy functional as $\varepsilon \to 0^+$. Furthermore, we study the
+    optimization of the heat content among all possible distributions of the insulating
+    material with a fixed total mass. Finally, we highlight a concentration breaking
+    phenomenon. Under a suitable non-degeneracy condition, if the boundary of the domain is
+    connected or the external temperature profile is constant, the optimal insulating layer
+    fails to cover the entire boundary whenever the total mass is sufficiently small. This
+    is shown to be optimal: an explicit example provides that a disconnected boundary can
+    trigger an anomalous double-phase transition, causing the insulation to fracture again
+    even at intermediate mass regimes.
+
+- title: 'Weighted Robin eigenvalue problems and nonlinear elliptic equations with general growth in the gradient'
+  authors: 'F. Della Pietra, G. di Blasio, G. Riey'
+  year: '2027'
+  journal: 'J. Funct. Anal. 292(6), 111795'
+  doi: '10.1016/j.jfa.2026.111795'
+  arxiv: '2512.20192'
+  tags: [eigenvalues, Robin conditions, existence and regularity]
+  abstract: >-
+    We prove an existence result for Robin boundary value problems modeled on \[
+    \begin{cases} \Delta u + |\nabla u|^2 + \lambda f(x) = 0 & \text{in } \Omega \\
+    \frac{\partial u}{\partial \nu} + \beta u = 0 & \text{on } \partial\Omega \end{cases} \]
+    where $\Omega$ is a bounded, sufficiently smooth open set in $\mathbb R^N$, $f(x)$
+    belongs to the Marcinkiewicz space $M^{\frac N2}$ and $\beta>0$, under a smallness
+    assumption on the datum $\lambda$. In order to study such problem, we will show several
+    properties of the weighted, singular Robin eigenvalue problem \[
+    \lambda_{1,f,\gamma}(\Omega)= \inf_{\psi\in
+    H^{1},\;\int_{\Omega}f\psi^{2}=1}\left\{\int_{\Omega}|\nabla
+    \psi|^{2}dx+\gamma\int_{\partial\Omega}\psi^{2}\right\}. \]
+
+- title: 'Upper and lower bounds for the first Robin eigenvalue of nonlinear elliptic operators'
+  authors: 'R. Barbato, F. Della Pietra'
+  year: '2026'
+  journal: 'Potential Analysis 64(3), 49'
+  doi: '10.1007/s11118-026-10280-1'
+  arxiv: '2410.12565'
+  tags: [eigenvalues, Robin conditions]
+  abstract: >-
+    Let $\Omega$ be a bounded, smooth domain of $\mathbb R^N$, $N\ge 2$. In this paper, we
+    prove some inequalities involving the first Robin eigenvalue of the $p$-laplacian
+    operator. In particular, we prove an upper bound for the first Robin eigenvalue of
+    nonlinear elliptic operators in terms of the first Dirichlet eigenvalue.
+
+- title: 'Existence and regularity results for a class of non-uniformly elliptic Robin problems'
+  authors: 'F. Della Pietra, G. di Blasio, T. Radice'
+  year: '2026'
+  journal: 'Analysis and Applications, in press'
+  doi: '10.1142/S0219530526500211'
+  arxiv: '2407.10607'
+  tags: [Robin conditions, existence and regularity]
+  abstract: >-
+    In this paper, we study the existence and the summability of solutions to a Robin
+    boundary value problem whose prototype is the following: $$ \begin{cases}
+    -\text{div}(b(|u|)\nabla u)=f &\text{in }\Omega,\\[.2cm] \displaystyle\frac{\partial
+    u}{\partial \nu}+\beta u=0 &\text{on }\partial\Omega \end{cases} $$ where $\Omega$ is a
+    bounded Lipschitz domain in $\mathbb R^N$, $N>2$, $\beta>0$, $b(s)$ is a positive
+    function which may vanish at infinity and $f$ belongs to a suitable Lebesgue space. The
+    presence of such a function $b$ in the principal part of the operator prevents it from
+    being uniformly elliptic when $u$ is large.
+
+- title: 'Some remarks on optimal insulation with Robin boundary conditions'
+  authors: 'F. Della Pietra, F. Oliva'
+  year: '2025'
+  journal: 'Calc. Var. Partial Differential Equations 64(5), 151'
+  doi: '10.1007/s00526-025-03009-2'
+  arxiv: '2409.20155'
+  tags: [optimal insulation, Robin conditions, eigenvalues, shape optimization]
+  abstract: >-
+    We consider an optimal insulation problem of a given domain in $\mathbb R^N$. We study a
+    model of heat trasfer determined by convection; this corresponds, before insulation, to
+    a Robin boundary value problem. We deal with a prototype which involves the first
+    eigenvalue of an elliptic differential operator. Such optimization problem, if the
+    convection heat transfer coefficient is sufficiently large and the total amount of
+    insulation is small enough, presents a symmetry breaking.
+
+- title: 'On the first Robin eigenvalue of the Finsler $p$-Laplace operator as $p \to 1$'
+  authors: 'R. Barbato, F. Della Pietra, G. Piscitelli'
+  year: '2024'
+  journal: 'J. Math. Anal. Appl. 540(2), 128660'
+  doi: '10.1016/j.jmaa.2024.128660'
+  arxiv: '2301.01546'
+  tags: [eigenvalues, Robin conditions, anisotropic problems]
+  abstract: >-
+    Let $\Omega$ be a bounded, connected, sufficiently smooth open set, $p>1$ and
+    $\beta\in\mathbb R$. In this paper, we study the $\Gamma$-convergence, as $p\rightarrow
+    1^+$, of the functional \[ J_p(\varphi)=\frac{\int_\Omega F^p(\nabla
+    \varphi)dx+\beta\int_{\partial \Omega} |\varphi|^pF(\nu)d\mathcal{H}^{N-1}}{\int_\Omega
+    |\varphi|^pdx} \] where $\varphi\in W^{1,p}(\Omega)\setminus\{0\}$ and $F$ is a
+    sufficientely smooth norm on $\mathbb R^n$. We study the limit of the first eigenvalue
+    $\lambda_1(\Omega,p,\beta)=\inf_{\substack{\varphi\in W^{1,p}(\Omega)\\ \varphi \ne
+    0}}J_p(\varphi)$, as $p\to 1^+$, that is: \begin{equation*}
+    \Lambda(\Omega,\beta)=\inf_{\substack{\varphi \in BV(\Omega)\\ \varphi\not\equiv
+    0}}\dfrac{|Du|_F(\Omega)+\min\{\beta,1\}\displaystyle \int_{\partial
+    \Omega}|\varphi|F(\nu)d\mathcal H^{N-1}}{\displaystyle s\int_\Omega |\varphi|dx}.
+    \end{equation*} Furthermore, for $\beta>-1$, we obtain an isoperimetric inequality for
+    $\Lambda(\Omega,\beta)$ depending on $\beta$. The proof uses an interior approximation
+    result for $BV(\Omega)$ functions by $C^\infty(\Omega)$ functions in the sense of strict
+    convergence on $\mathbb R^n$ and a trace inequality in $BV$ with respect to the
+    anisotropic total variation.
+
+- title: 'Pólya-type estimates for the first Robin eigenvalue of elliptic operators'
+  authors: 'F. Della Pietra'
+  year: '2024'
+  journal: 'Arch. Math. 123(2), 185–197'
+  doi: '10.1007/s00013-024-02012-x'
+  arxiv: '2402.08474'
+  tags: [eigenvalues, Robin conditions]
+  abstract: >-
+    The aim of this paper is to obtain optimal estimates for the first Robin eigenvalue of
+    the anisotropic $p$-Laplace operator, namely: \[
+    \lambda_F(\beta,\Omega)=\lambda_{F}(p,\beta,\Omega)= \min_{\psi\in
+    W^{1,p}(\Omega)\setminus\{0\} } \frac{\int_\Omega F(\nabla \psi)^p dx
+    +\beta\int_{\partial\Omega}|\psi|^p F(\nu_{\Omega}) d\mathcal H^{N-1}
+    }{\int_\Omega|\psi|^p dx} \] where $p\in]1,+\infty[$, $\Omega$ is a bounded, convex
+    domain in $\mathbb R^{N}$, $\nu_{\Omega}$ is its Euclidean outward normal, $\beta$ is a
+    real number, and $F$ is a sufficiently smooth norm on $\mathbb R^{N}$. We show an upper
+    bound for $\lambda_{F}(\beta,\Omega)$ in terms of the first eigenvalue of a
+    one-dimensional nonlinear problem, which depends on $\beta$ and on the volume and the
+    anisotropic perimeter of $\Omega$, in the spirit of the classical estimates of Pólya for the Euclidean Dirichlet Laplacian. We will also provide a lower bound
+    for the torsional rigidity \[ \tau_p(\beta,\Omega)^{p-1} = \max_{\substack{\psi\in
+    W^{1,p}(\Omega)\setminus\{0\}}} \dfrac{\left(\int_\Omega |\psi| \,
+    dx\right)^p}{\int_\Omega F(\nabla\psi)^p dx+\beta \int_{\partial\Omega}|\psi|^p
+    F(\nu_{\Omega}) d\mathcal H^{N-1} }, \] when $\beta>0$. The obtained results are new
+    also in the case of the classical Euclidean Laplacian.
+
+- title: 'Finite Element Approximation of the Hardy constant'
+  authors: 'F. Della Pietra, G. Fantuzzi, L. Ignat, A.L. Masiello, G. Paoli, E. Zuazua'
+  year: '2024'
+  journal: 'J. Convex Anal. 31, 497–523'
+  link: 'https://www.heldermann.de/JCA/JCA31/JCA312/jca31027.htm'
+  arxiv: '2308.01580'
+  tags: []
+  abstract: >-
+    We consider finite element approximations to the optimal constant for the Hardy
+    inequality with exponent $p=2$ in bounded domains of dimension $n=1$ or $n \geq 3$. For
+    finite element spaces of piecewise linear and continuous functions on a mesh of size
+    $h$, we prove that the approximate Hardy constant converges to the optimal Hardy
+    constant at a rate proportional to $1/| \log h |^2$. This result holds in dimension
+    $n=1$, in any dimension $n \geq 3$ if the domain is the unit ball and the finite element
+    discretization exploits the rotational symmetry of the problem, and in dimension $n=3$
+    for general finite element discretizations of the unit ball. In the first two cases, our
+    estimates show excellent quantitative agreement with values of the discrete Hardy
+    constant obtained computationally.
+
+- title: 'Sharp estimates for the first Robin eigenvalue of nonlinear elliptic operators'
+  authors: 'F. Della Pietra, G. Piscitelli'
+  year: '2024'
+  journal: 'J. Differential Equations 386, 269–293'
+  doi: '10.1016/j.jde.2023.12.039'
+  arxiv: '2204.01814'
+  tags: [eigenvalues, Robin conditions]
+  abstract: >-
+    The aim of this paper is to obtain optimal estimates for the first Robin eigenvalue of
+    the anisotropic $p$-Laplace operator, namely: \begin{equation*}
+    \lambda_1(\beta,\Omega)=\min_{\psi\in W^{1,p}(\Omega)\setminus\{0\} }
+    \frac{\displaystyle\int_\Omega F(\nabla \psi)^p dx +\beta
+    \displaystyle\int_{\partial\Omega}|\psi|^pF(\nu_{\Omega}) d\mathcal H^{N-1}
+    }{\displaystyle\int_\Omega|\psi|^p dx}, \end{equation*} where $p\in]1,+\infty[$,
+    $\Omega$ is a bounded, mean convex domain in $\mathbb R^{N}$, $\nu_{\Omega}$ is its
+    Euclidean outward normal, $\beta$ is a real number, and $F$ is a sufficiently smooth
+    norm on $\mathbb R^{N}$. The estimates we found are in terms of the first eigenvalue of
+    a one-dimensional nonlinear problem, which depends on $\beta$ and on geometrical
+    quantities associated to $\Omega$. More precisely, we prove a lower bound of
+    $\lambda_{1}$ in the case $\beta>0$, and a upper bound in the case $\beta<0$. As a
+    consequence, we prove, for $\beta>0$, a lower bound for $\lambda_{1}(\beta,\Omega)$ in
+    terms of the anisotropic inradius of $\Omega$ and, for $\beta<0$, an upper bound of
+    $\lambda_{1}(\beta,\Omega)$ in terms of $\beta$.
+
+- title: 'On a nonlinear Robin problem with an absorption term on the boundary and $L^1$ data'
+  authors: 'F. Della Pietra, F. Oliva, S. Segura de León'
+  year: '2024'
+  journal: 'Adv. Nonlinear Anal. 13(1), 20230118'
+  doi: '10.1515/anona-2023-0118'
+  arxiv: '2303.17232'
+  tags: [Robin conditions, existence and regularity]
+  abstract: >-
+    We deal with existence and uniqueness of nonnegative solutions to \begin{equation*}
+    \left\{ \begin{array}{l} -\Delta u = f(x) \text{ in }\Omega, \frac{\partial u}{\partial
+    \nu} + \lambda(x) u = \frac{g(x)}{u^\eta} \text{ on } \partial\Omega, \end{array}
+    \right. \end{equation*} where $\eta\ge 0$ and $f,\lambda$ and $g$ are nonnegative
+    integrable functions. The set $\Omega\subset\mathbb{R}^N (N> 2)$ is open and bounded
+    with smooth boundary and $\nu$ denotes its unit outward normal vector. More generally,
+    we handle equations driven by monotone operators of $p$-Laplacian type jointly with
+    nonlinear boundary conditions. We prove existence of an entropy solution and check that
+    this solution is unique under natural assumptions. Among other features, we study the
+    regularizing effect given to the solution by both the absorption and the nonlinear
+    boundary term.
+
+- title: 'Behaviour of solutions to $p$-Laplacian with Robin boundary conditions as $p$ goes to $1$'
+  authors: 'F. Della Pietra, F. Oliva, S. Segura de León'
+  year: '2024'
+  journal: 'Proc. Roy. Soc. Edinburgh Sect. A 154(1), 105–130'
+  doi: '10.1017/prm.2022.92'
+  arxiv: '2206.03337'
+  tags: [Robin conditions, existence and regularity]
+  abstract: >-
+    We study the asymptotic behaviour, as $p\to 1^{+}$, of the solutions of the following
+    inhomogeneous Robin boundary value problem: \begin{equation} \label{pbabstract} \tag{P}
+    \left\{\begin{array}{ll} \displaystyle -\Delta_p u_p = f & \text{in }\Omega,
+    \displaystyle |\nabla u_p|^{p-2}\nabla u_p\cdot \nu +\lambda |u_p|^{p-2}u_p = g&
+    \text{on } \partial\Omega, \end{array}\right. \end{equation} where $\Omega$ is a bounded
+    domain in $\mathbb R^{N}$ with sufficiently smooth boundary, $\nu$ is its unit outward
+    normal vector and $\Delta_p v$ is the $p$-Laplacian operator with $p>1$. The data $f\in
+    L^{N,\infty}(\Omega)$ (which denotes the Marcinkiewicz space) and $\lambda,g$ are
+    bounded functions defined on $\partial\Omega$ with $\lambda\ge0$. We find the threshold
+    below which the family of $p$--solutions goes to 0 and above which this family blows up.
+    As a second interest we deal with the $1$-Laplacian problem formally arising by taking
+    $p\to 1^+$ in \eqref{pbabstract}.
+
+- title: 'Motion of level sets by inverse anisotropic mean curvature'
+  authors: 'F. Della Pietra, N. Gavitone, C. Xia'
+  year: '2023'
+  journal: 'Comm. Anal. Geom. 31(1), 97–118'
+  doi: '10.4310/CAG.2023.V31.N1.A4'
+  arxiv: '1804.06639'
+  tags: [anisotropic problems]
+  abstract: >-
+    In this paper we consider the weak formulation of the inverse anisotropic mean curvature
+    flow, in the spirit of Huisken-Ilmanen. By using approximation method involving
+    Finsler-p-Laplacian, we prove the existence and uniqueness of weak solutions.
+
+- title: 'On the behaviour of the first eigenvalue of the $p$-Laplacian with Robin boundary conditions as $p$ goes to $1$'
+  authors: 'F. Della Pietra, C. Nitsch, F. Oliva, C. Trombetti'
+  year: '2023'
+  journal: 'Adv. Calc. Var. 16(4), 1123–1135'
+  doi: '10.1515/acv-2021-0085'
+  arxiv: '2110.15226'
+  tags: [eigenvalues, Robin conditions]
+  abstract: >-
+    In this paper we study the $\Gamma$-limit, as $p\to 1$, of the functional $$
+    J_{p}(u)=\frac{\displaystyle\int_\Omega |\nabla u|^p + \beta\int_{ \partial \Omega}
+    |u|^p}{\displaystyle \int_\Omega |u|^p}, $$ where $\Omega$ is a smooth bounded open set
+    in $\mathbb R^{N}$, $p>1$ and $\beta$ is a real number. Among our results, for $\beta
+    >-1$, we derive an isoperimetric inequality for \[ \Lambda(\Omega,\beta)=\inf_{u \in
+    BV(\Omega), u\not \equiv 0} \frac{\displaystyle |Du|(\Omega) + \min(\beta,1)\int_{
+    \partial \Omega} |u|}{\displaystyle \int_\Omega |u|} \] which is the limit as $p\to
+    1^{+}$ of $ \lambda(\Omega,p,\beta)= \displaystyle \min_{u\in W^{1,p}(\Omega)} J_{p}(u).
+    $ We show that among all bounded and smooth open sets with given volume, the ball
+    maximizes $\Lambda(\Omega, \beta)$ when $\beta \in$ $(-1,0)$ and minimizes
+    $\Lambda(\Omega, \beta)$ when $\beta \in[0, \infty)$.
+
+- title: 'An optimal insulation problem'
+  authors: 'F. Della Pietra, C. Nitsch, C. Trombetti'
+  year: '2022'
+  journal: 'Math. Ann. 382(1–2), 745–759'
+  doi: '10.1007/s00208-020-02058-6'
+  arxiv: '2005.11934'
+  tags: [optimal insulation, Robin conditions, shape optimization]
+  abstract: >-
+    In this paper we consider a minimization problem which arises from thermal insulation. A
+    compact connected set $K$, which represents a conductor of constant temperature, say
+    $1$, is thermally insulated by surrounding it with a layer of thermal insulator, the
+    open set $\Omega\setminus K$ with $K\subset\bar\Omega$. The heat dispersion is then
+    obtained as \[ \inf\left\{ \int_{\Omega}|\nabla \varphi|^{2}dx
+    +\beta\int_{\partial^{*}\Omega}\varphi^{2}d\mathcal H^{n-1} ,\;\varphi\in H^{1}(\mathbb
+    R^{n}), \, \varphi\ge 1\text{ in } K\right\}, \] for some positive constant $\beta$. We
+    mostly restrict our analysis to the case of an insulating layer of constant thickness.
+    We let the set $K$ vary, under prescribed geometrical constraints, and we look for the
+    best (or worst) geometry in terms of heat dispersion. We show that under perimeter
+    constraint the disk in two dimensions is the worst one. The same is true for the ball in
+    higher dimension but under different constraints. We finally discuss few open problems.
+
+- title: 'Symmetrization with respect to mixed volumes'
+  authors: 'F. Della Pietra, N. Gavitone, C. Xia'
+  year: '2021'
+  journal: 'Adv. Math. 388, 107887'
+  doi: '10.1016/j.aim.2021.107887'
+  arxiv: '1902.04965'
+  tags: [symmetrization]
+  abstract: >-
+    In this paper we introduce new symmetrization with respect to mixed volume or
+    anisotropic curvature integral, which generalizes the one with respect to
+    quermassintegral due to Talenti and Tso. We show a Pólya-Szego type principle for such
+    symmetrization -- it diminishes the anisotropic Hessian integral for quasi-convex
+    functions. We achieve this by a systematic study of invariants on non-symmetric matrices
+    with real eigenvalues and the higher order anisotropic mean curvatures of level sets,
+    which may be of independent interest. As applications, we establish a comparison
+    principle for anisotropic Hessian equations and sharp anisotropic Sobolev inequalities.
+
+- title: 'An optimization problem in thermal insulation with Robin boundary conditions'
+  authors: 'F. Della Pietra, C. Nitsch, R. Scala, C. Trombetti'
+  year: '2021'
+  journal: 'Comm. Partial Differential Equations 46(12), 2288–2304'
+  doi: '10.1080/03605302.2021.1931885'
+  arxiv: '2008.02193'
+  tags: [optimal insulation, Robin conditions, shape optimization]
+  abstract: >-
+    We study thermal insulating of a bounded body $\Omega\subset \mathbb{R}^n$. Under a
+    prescribed heat source $f\geq 0$, we consider a model of heat transfer between $\Omega$
+    and the environment determined by convection; this corresponds, before insulation, to
+    Robin boundary conditions. The body is then surrounded by a layer of insulating material
+    of thickness of size $\varepsilon>0$, and whose conductivity is also proportional to
+    $\varepsilon$. This corresponds to the case of a small amount of insulating material,
+    with excellent insulating properties. We then compute the $\Gamma$-limit of the energy
+    functional $F_\varepsilon$ and prove that this is a functional $F$ whose minimizers
+    still satisfy an elliptic PDEs system with a non uniform Robin boundary condition
+    depending on the distribution of insulating layer around $\Omega$. In a second step we
+    study the maximization of heat content (which measures the goodness of the insulation)
+    among all the possible distributions of insulating material with fixed mass, and prove
+    an optimal upper bound in terms of geometric properties. Eventually we prove a
+    conjecture which states that the ball surrounded by a uniform distribution of insulating
+    material maximizes the heat content.
+
+- title: 'Efficiency and localisation for the first Dirichlet eigenfunction'
+  authors: 'M. van den Berg, F. Della Pietra, G. di Blasio, N. Gavitone'
+  year: '2021'
+  journal: 'J. Spectr. Theory 11(3), 981–1003'
+  doi: '10.4171/JST/363'
+  arxiv: '1905.06591'
+  tags: [eigenvalues]
+  abstract: >-
+    Bounds are obtained for the efficiency or mean to peak ratio $E(\Omega)$ for the first
+    Dirichlet eigenfunction (positive) for open, connected sets $\Omega$ with finite measure
+    in Euclidean space $\R^m$. It is shown that (i) localisation implies vanishing
+    efficiency, (ii) a vanishing upper bound for the efficiency implies localisation, (iii)
+    localisation occurs for the first Dirichlet eigenfunctions for a wide class of
+    elongating bounded, open, convex and planar sets, (iv) if $\Omega_n$ is any
+    quadrilateral with perpendicular diagonals of lengths $1$ and $n$ respectively, then the
+    sequence of first Dirichlet eigenfunctions localises, and
+    $E(\Omega_n)=O\big(n^{-2/3}\log n\big)$. This disproves some claims in the literature. A
+    key technical tool is the Feynman-Kac formula.
+
+- title: 'An optimal bound for nonlinear eigenvalues and torsional rigidity on domains with holes'
+  authors: 'F. Della Pietra, G. Piscitelli'
+  year: '2020'
+  journal: 'Milan J. Math. 88, 373–384'
+  doi: '10.1007/s00032-020-00320-9'
+  arxiv: '2005.13840'
+  tags: [eigenvalues, torsional rigidity]
+  abstract: >-
+    In this paper we prove an optimal upper bound for the first eigenvalue of a
+    Robin-Neumann boundary value problem for the p-Laplacian operator in domains with convex
+    holes. An analogous estimate is obtained for the corresponding torsional rigidity
+    problem.
+
+- title: 'Saturation phenomena for some classes of nonlinear nonlocal eigenvalue problems'
+  authors: 'F. Della Pietra, G. Piscitelli'
+  year: '2020'
+  journal: 'Atti Accad. Naz. Lincei Rend. Lincei Mat. Appl. 31(1), 131–150'
+  doi: '10.4171/RLM/883'
+  arxiv: '1902.04578'
+  tags: [eigenvalues]
+  abstract: >-
+    Let us consider the following minimum problem \[ \lambda_\alpha(p,r)=
+    \min_{\substack{u\in W_{0}^{1,p}(-1,1)\\
+    u\not\equiv0}}\dfrac{\displaystyle\int_{-1}^{1}|u'|^{p}dx+\alpha\left|\int_{-1}^{1}|u|^{r-1}u\,
+    dx\right|^{\frac pr}}{\displaystyle\int_{-1}^{1}|u|^{p}dx}, \] where $\alpha\in\mathbb
+    R$, $p\ge 2$ and $\frac p2 \le r \le p$. We show that there exists a critical value
+    $\alpha_C=\alpha_C (p,r)$ such that the minimizers have constant sign up to
+    $\alpha=\alpha_{C}$ and then they are odd when $\alpha>\alpha_{C}$.
+
+- title: 'Sharp estimates on the first Dirichlet eigenvalue of nonlinear elliptic operators via maximum principle'
+  authors: 'F. Della Pietra, G. di Blasio, N. Gavitone'
+  year: '2020'
+  journal: 'Adv. Nonlinear Anal. 9, 278–291'
+  doi: '10.1515/anona-2017-0281'
+  arxiv: '1710.03140'
+  tags: [eigenvalues, anisotropic problems]
+  abstract: >-
+    In this paper we study optimal lower and upper bounds for functionals involving the
+    first Dirichlet eigenvalue $\lambda_{F}(p,\Omega)$ of the anisotropic $p$-Laplacian,
+    $1<p<+\infty$. Our aim is to enhance how, by means of the $\mathcal P$-function method,
+    it is possible to get several sharp estimates for $\lambda_{F}(p,\Omega)$ in terms of
+    several geometric quantities associated to the domain. The $\mathcal P$-function method
+    is based on a maximum principle for a suitable function involving the eigenfunction and
+    its gradient.
+
+- title: 'On the second Dirichlet eigenvalue of some nonlinear anisotropic elliptic operators'
+  authors: 'F. Della Pietra, N. Gavitone, G. Piscitelli'
+  year: '2019'
+  journal: 'Bull. Sci. Math. 155, 10–32'
+  doi: '10.1016/j.bulsci.2019.02.005'
+  arxiv: '1704.00508'
+  tags: [eigenvalues, anisotropic problems]
+  abstract: >-
+    Let $\Omega$ be a bounded open set of $\mathbb R^{n}$, $n\ge 2$. In this paper we mainly
+    study some properties of the second Dirichlet eigenvalue $\lambda_{2}(p,\Omega)$ of the
+    anisotropic $p$-Laplacian \[ -\mathcal Q_{p}u:=-\textrm{div} \left(F^{p-1}(\nabla
+    u)F_\xi (\nabla u)\right), \] where $F$ is a suitable smooth norm of $\mathbb R^{n}$ and
+    $p\in]1,+\infty[$. We provide a lower bound of $\lambda_{2}(p,\Omega)$ among bounded
+    open sets of given measure, showing the validity of a Hong-Krahn-Szego type inequality.
+    Furthermore, we investigate the limit problem as $p\to+\infty$.
+
+- title: 'On functionals involving the torsional rigidity related to some classes of nonlinear operators'
+  authors: 'F. Della Pietra, N. Gavitone, S. Guarino Lo Bianco'
+  year: '2018'
+  journal: 'J. Differential Equations 265(12), 6424–6442'
+  doi: '10.1016/j.jde.2018.07.030'
+  arxiv: '1705.03330'
+  tags: [torsional rigidity, anisotropic problems]
+  abstract: >-
+    In this paper we study optimal estimates for two functionals involving the anisotropic
+    $p$-torsional rigidity $T_p(\Omega)$, $1<p<+\infty$. More precisely, we study
+    $\Phi(\Omega)=\frac{T_p(\Omega)}{|\Omega|M(\Omega)}$ and
+    $\Psi(\Omega)=\frac{T_p(\Omega)}{|\Omega|[R_{F}(\Omega)]^{\frac{p}{p-1}}}$, where
+    $M(\Omega)$ is the maximum of the torsion function $u_{\Omega}$ and $R_F(\Omega)$ is the
+    anisotropic inradius of $\Omega$.
+
+- title: 'Anisotropic Hardy inequalities'
+  authors: 'F. Della Pietra, G. di Blasio, N. Gavitone'
+  year: '2018'
+  journal: 'Proc. Roy. Soc. Edinburgh Sect. A 148(3), 483–498'
+  doi: '10.1017/S0308210517000336'
+  arxiv: '1512.05513'
+  tags: [anisotropic problems]
+  abstract: >-
+    We study some Hardy-type inequalities involving a general norm in $R^n$ and an
+    anisotropic distance function to the boundary. The case of the optimality of the
+    constants is also addressed.
+
+- title: 'A sharp weighted anisotropic Poincaré inequality for convex domains'
+  authors: 'F. Della Pietra, N. Gavitone, G. Piscitelli'
+  year: '2017'
+  journal: 'C. R. Math. Acad. Sci. Paris 355(7), 748–752'
+  doi: '10.1016/j.crma.2017.06.005'
+  arxiv: '1704.02653'
+  tags: [anisotropic problems]
+  abstract: >-
+    We prove an optimal lower bound for the best constant in a class of weighted anisotropic
+    Poincaré inequalities
+
+- title: 'Optimizing the first eigenvalue of some quasilinear operators with respect to the boundary conditions'
+  authors: 'F. Della Pietra, N. Gavitone, H. Kovařík'
+  year: '2017'
+  journal: 'ESAIM Control Optim. Calc. Var. 23(4), 1381–1395'
+  doi: '10.1051/cocv/2016058'
+  arxiv: '1511.03596'
+  tags: [eigenvalues, Robin conditions]
+  abstract: >-
+    We consider a class of quasilinear operators on a bounded domain $\Omega\subset \mathbb
+    R^n$ and address the question of optimizing the first eigenvalue with respect to the
+    boundary conditions, which are of the Robin-type. We describe the optimizing boundary
+    conditions and establish upper and lower bounds on the respective maximal and minimal
+    eigenvalue.
+
+- title: 'Blow-up solutions for some nonlinear elliptic equations involving a Finsler-Laplacian'
+  authors: 'F. Della Pietra, G. di Blasio'
+  year: '2017'
+  journal: 'Publ. Mat. 61, 213–238'
+  doi: '10.5565/PUBLMAT_61117_08'
+  arxiv: '1502.06768'
+  tags: [anisotropic problems, existence and regularity]
+  abstract: >-
+    In this paper we prove existence results and asymptotic behavior for strong solutions
+    $u\in W^{2,2}_{\textrm{loc}}(\Omega)$ of the nonlinear elliptic problem \begin{equation}
+    \tag{P} \label{abstr} \left\{ \begin{array}{ll} -\Delta_{H}u+H(\nabla u)^{q}+\lambda
+    u=f&\text{in }\Omega,\\ u\rightarrow +\infty &\text{on }\partial\Omega, \end{array}
+    \right. \end{equation} where $H$ is a suitable norm of $\mathbb R^{n}$, $\Omega$ is a
+    bounded domain, $\Delta_{H}$ is the Finsler Laplacian, $1<q\le 2$, $\lambda>0$ and $f$
+    is a suitable function in $L^{\infty}_{\textrm{loc}}$. Furthermore, we are interested in
+    the behavior of the solutions when $\lambda\rightarrow 0^{+}$, studying the so-called
+    ergodic problem associated to \eqref{abstr}. A key role in order to study the ergodic
+    problem will be played by local gradient estimates for \eqref{abstr}.
+
+- title: 'A saturation phenomenon for a nonlinear nonlocal eigenvalue problem'
+  authors: 'F. Della Pietra, G. Piscitelli'
+  year: '2016'
+  journal: 'NoDEA Nonlinear Differential Equations Appl. 23(6), 62'
+  doi: '10.1007/s00030-016-0416-8'
+  arxiv: '1603.06517'
+  tags: [eigenvalues]
+  abstract: >-
+    Given $1\le q \le 2$ and $\alpha\in\mathbb R$, we study the properties of the solutions
+    of the minimum problem \[
+    \lambda(\alpha,q)=\min\left\{\dfrac{\displaystyle\int_{-1}^{1}|u'|^{2}dx+\alpha\left|\int_{-1}^{1}|u|^{q-1}u\,
+    dx\right|^{\frac2q}}{\displaystyle\int_{-1}^{1}|u|^{2}dx}, u\in
+    H_{0}^{1}(-1,1),\,u\not\equiv 0\right\}. \] In particular, depending on $\alpha$ and
+    $q$, we show that the minimizers have constant sign up to a critical value of
+    $\alpha=\alpha_{q}$, and when $\alpha>\alpha_{q}$ the minimizers are odd.
+
+- title: 'Sharp estimates and existence for anisotropic elliptic problems with general growth in the gradient'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2016'
+  journal: 'Z. Anal. Anwend. 35, 61–80'
+  doi: '10.4171/ZAA/1555'
+  arxiv: '1402.3086'
+  tags: [anisotropic problems, symmetrization, existence and regularity]
+  abstract: >-
+    In this paper, we prove sharp estimates and existence results for anisotropic nonlinear
+    elliptic problems with lower order terms depending on the gradient. Our prototype is: $
+    \left\{ \begin{array}{ll} -\mathcal Q_{p}u =[H(Du)]^{q}+f(x) &\text{in }\Omega,\\
+    u=0&\text{on }\partial\Omega. \end{array} \right. $ Here $\Omega$ is a bounded open set
+    of $\mathbb R^{N}$, $N\ge 2$, $0<p-1<q\le p<N$, and $\mathcal Q_{p}$ is the anisotropic
+    operator $ \mathcal Q_{p} u ={\rm div}\left( [H(Du)]^{p-1}H_{\xi}(Du) \right)$, where
+    $H$ is a suitable norm of $\mathbb R^{N}$. Moreover, $f$ belongs to an appropriate
+    Marcinkiewicz space.
+
+- title: 'Symmetrization with respect to the anisotropic perimeter and applications'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2015'
+  journal: 'Math. Ann. 363(3–4), 953–971'
+  doi: '10.1007/s00208-015-1191-2'
+  arxiv: '1410.0504'
+  tags: [symmetrization, anisotropic problems]
+  abstract: >-
+    In this paper we introduce a new type of symmetrization, which preserves the anisotropic
+    perimeter of the level sets of a suitable concave smooth function, in order to prove
+    sharp comparison results for solutions of a class of homogeneous Dirichlet fully
+    nonlinear elliptic problems of second order and for suitable anisotropic Hessian
+    integrals.
+
+- title: 'Symmetry breaking in a constrained Cheeger type isoperimetric inequality'
+  authors: 'B. Brandolini, F. Della Pietra, C. Nitsch, C. Trombetti'
+  year: '2015'
+  journal: 'ESAIM Control Optim. Calc. Var. 21(2), 359–371'
+  doi: '10.1051/cocv/2014016'
+  arxiv: '1305.6271'
+  tags: [shape optimization]
+  abstract: >-
+    We study the optimal constant in a Sobolev inequality for BV functions with zero mean
+    value and vanishing outside a bounded open set. We are interested in finding the best
+    possible embedding constant in terms of the measure of the domain alone. We set up an
+    optimal shape problem and we completely characterize the behavior of optimal domains.
+
+- title: 'Some remarks on a shape optimization problem'
+  authors: 'F. Della Pietra'
+  year: '2014'
+  journal: 'Kodai Math. J. 37(3), 608–619'
+  doi: '10.2996/kmj/1414674612'
+  arxiv: '1403.5887'
+  tags: [shape optimization]
+  abstract: >-
+    Given $\Omega$ bounded open set of $\mathbb R^{n}$ and $\alpha\in \mathbb R$, let us
+    consider \[ \mu(\Omega,\alpha)=\min_{\substack{v\in W_{0}^{1,2}(\Omega)\\v\not\equiv 0}}
+    \frac{\displaystyle\int_{\Omega} |\nabla v|^{2}dx+\alpha
+    \left|\displaystyle\int_{\Omega}|v|v\,dx \right|}{\displaystyle\int_{\Omega} |v|^{2}dx}.
+    \] We study some properties of $\mu(\Omega,\alpha)$ and of its minimizers, and,
+    depending on $\alpha$, we determine the set $\Omega_{\alpha}$ among those of fixed
+    measure such that $\mu(\Omega_{\alpha},\alpha)$ is the smallest possible.
+
+- title: 'Faber-Krahn inequality for anisotropic eigenvalue problems with Robin boundary conditions'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2014'
+  journal: 'Potential Analysis 41(4), 1147–1166'
+  doi: '10.1007/s11118-014-9412-y'
+  arxiv: '1311.3456'
+  tags: [eigenvalues, Robin conditions, anisotropic problems]
+  abstract: >-
+    In this paper we study the main properties of the first eigenvalue and its
+    eigenfunctions of a class of highly nonlinear elliptic operators in a bounded Lipschitz
+    domain, assuming a Robin boundary condition. Moreover, we prove a Faber-Krahn
+    inequality.
+
+- title: 'Stability results for some fully nonlinear eigenvalue estimates'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2014'
+  journal: 'Commun. Contemp. Math. 16(5), 1350039'
+  doi: '10.1142/S0219199713500399'
+  arxiv: '1302.7252'
+  tags: [eigenvalues]
+  abstract: >-
+    In this paper, we give some stability estimates for the Faber-Krahn inequality relative
+    to the eigenvalues of Hessian operators
+
+- title: 'Sharp bounds for the first eigenvalue and the torsional rigidity related to some anisotropic operators'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2014'
+  journal: 'Math. Nachr. 287, 194–209'
+  doi: '10.1002/mana.201200296'
+  arxiv: '1210.5848'
+  tags: [eigenvalues, torsional rigidity, anisotropic problems]
+  abstract: >-
+    We prove a sharp upper bound for the first Dirichlet eigenvalue of a class of nonlinear
+    elliptic operators which includes the p-Laplace and the pseudo-p-Laplace operators.
+    Moreover, we prove a stability result by means of a suitable isoperimetric deficity.
+    Finally, we give a sharp lower bound for the anisotropic p-torsional rigidity.
+
+- title: 'Upper bounds for the eigenvalues of Hessian equations'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2014'
+  journal: 'Ann. Mat. Pura Appl. 193(3), 923–938'
+  doi: '10.1007/s10231-012-0307-5'
+  arxiv: '1209.0877'
+  tags: [eigenvalues]
+  abstract: >-
+    We prove some upper bounds for the Dirichlet eigenvalues of a class of fully nonlinear
+    elliptic equations, namely the Hessian equations
+
+- title: 'Anisotropic elliptic equations with general growth in the gradient and Hardy-type potentials'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2013'
+  journal: 'J. Differential Equations 255(11), 3788–3810'
+  doi: '10.1016/j.jde.2013.07.019'
+  arxiv: '1209.0928'
+  tags: [anisotropic problems, existence and regularity, symmetrization]
+  abstract: >-
+    We give existence and regularity results for solutions of some nonlinear elliptic
+    problems. The equations we deal with are modeled on a problem which involves in its
+    principal part an anisotropic operator, a Hardy-type potential, and a lower-order term
+    depending on the gradient.
+
+- title: 'Anisotropic elliptic problems involving Hardy-type potentials'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2013'
+  journal: 'J. Math. Anal. Appl. 397(2), 800–813'
+  doi: '10.1016/j.jmaa.2012.08.008'
+  tags: [anisotropic problems, existence and regularity]
+
+- title: 'The relative isoperimetric inequality in the plane: the anisotropic case'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2013'
+  journal: 'J. Convex Anal. 20(1), 157–180'
+  link: 'https://www.heldermann.de/JCA/JCA20/JCA201/jca20010.htm'
+  arxiv: '1209.0917'
+  tags: [anisotropic problems]
+  abstract: >-
+    We prove a relative isoperimetric inequality in the plane, when the perimeter is defined
+    with respect to a convex, positively homogeneous function of degree one, and
+    characterize the minimizers.
+
+- title: 'Symmetrization for Neumann anisotropic problems and related questions'
+  authors: 'F. Della Pietra, N. Gavitone'
+  year: '2012'
+  journal: 'Adv. Nonlinear Stud. 12(2), 219–235'
+  doi: '10.1515/ans-2012-0203'
+  tags: [symmetrization, anisotropic problems]
+
+- title: 'Breaking of resonance for elliptic problems with strong degeneration at infinity'
+  authors: 'F. Della Pietra, I. Peral'
+  year: '2011'
+  journal: 'Commun. Pure Appl. Anal. 10(2), 593–612'
+  doi: '10.3934/cpaa.2011.10.593'
+  tags: [existence and regularity]
+
+- title: 'Comparison, existence and regularity results for a class of non-uniformly elliptic equations'
+  authors: 'F. Della Pietra, G. di Blasio'
+  year: '2010'
+  journal: 'Differ. Equ. Appl. 2, 79–103'
+  link: 'https://dea.ele-math.com/02-07/Comparison,-existence-and-regularity-results-for-a-class-of-non-uniformly-elliptic-equations'
+  tags: [existence and regularity, symmetrization]
+
+- title: 'Existence and comparison results for non-uniformly parabolic problems'
+  authors: 'F. Della Pietra, G. di Blasio'
+  year: '2010'
+  journal: 'Mediterr. J. Math. 7(3), 323–340'
+  doi: '10.1007/s00009-010-0066-8'
+  tags: [existence and regularity, symmetrization]
+
+- title: 'Existence results for nonlinear elliptic problems with unbounded coefficients'
+  authors: 'F. Della Pietra, G. di Blasio'
+  year: '2009'
+  journal: 'Nonlinear Anal. 71(1–2), 72–87'
+  doi: '10.1016/j.na.2008.10.047'
+  tags: [existence and regularity]
+
+- title: 'Risultati di esistenza per alcune classi di problemi ellittici nonlineari'
+  authors: 'F. Della Pietra'
+  year: '2009'
+  journal: 'La Matematica nella Società e nella Cultura (1) 2, 231–234'
+  tags: [existence and regularity]
+
+- title: 'Existence results for non-uniformly elliptic equations with general growth in the gradient'
+  authors: 'F. Della Pietra'
+  year: '2008'
+  journal: 'Differential Integral Equations 21(9–10), 821–836'
+  doi: '10.57262/die/1356038587'
+  tags: [existence and regularity]
+
+- title: 'Schwarz symmetrization in nonlinear elliptic problems with lower-order terms'
+  authors: 'F. Della Pietra'
+  year: '2005'
+  journal: 'Ricerche di Matematica 54, 165–183'
+  tags: [symmetrization, existence and regularity]
