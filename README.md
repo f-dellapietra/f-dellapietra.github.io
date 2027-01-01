@@ -7,3 +7,5 @@ Sito personale, pubblicato con GitHub Pages (Jekyll) dal ramo `main`. Ogni modif
 - `index.html`, `research.html`, `teaching.html`, `outreach.html`, `publications.html`: testi delle pagine.
 - `assets/css/style.css`: stile; `assets/img/portrait.jpg`: foto.
 - `scripts/level_sets.py`: genera la figura dei livelli (autofunzione di Dirichlet e riordinamento).
+- `scripts/theme_figures.py`: genera le figure dei temi nella pagina Research (`_includes/fig-*.svg`).
+- `assets/js/string.js`: corda che suona nella pagina Outreach; `assets/img/preview.png`: anteprima del link.
