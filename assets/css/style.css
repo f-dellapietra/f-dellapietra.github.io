@@ -40,7 +40,7 @@ nav :focus-visible,.hero :focus-visible{outline-color:var(--glow)}
 
 .hero,.band{background:var(--night);color:var(--nink)}
 .hero{position:relative;overflow:hidden}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:48px;align-items:center;padding-block:84px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px;align-items:center;padding-block:84px}
 .hero h1{font-size:clamp(38px,6vw,58px);font-weight:400;letter-spacing:-.015em;line-height:1.05}
 .lead{font-style:italic;font-size:22px;line-height:1.4;color:#d5daea;margin:18px 0 0}
 .affil{font:15px/1.7 var(--sans);color:var(--nmuted);margin:20px 0 0}
@@ -49,7 +49,9 @@ nav :focus-visible,.hero :focus-visible{outline-color:var(--glow)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0;font:14px var(--sans)}
 .chips a{color:var(--nink);text-decoration:none;border:1px solid var(--nline);background:var(--night2);border-radius:999px;padding:9px 16px}
 .chips a:hover{border-color:var(--glow)}
-.lines{position:absolute;height:150%;top:-25%;right:-4%;fill:none;stroke:var(--glow);stroke-width:.45;opacity:.3}
+/* drawing: right of the text, off the edge of the screen, never behind the photo */
+.lines{position:absolute;left:calc(50% + 345px);top:50%;height:400px;transform:translateY(-50%);fill:var(--glow);fill-opacity:.05;stroke:var(--glow);stroke-width:.6;stroke-opacity:.55}
+@media(max-width:1020px){.lines{display:none}}
 .band .wrap{padding-block:52px 44px}
 .band h1{font-size:clamp(36px,5vw,48px);font-weight:400;letter-spacing:-.01em}
 .band .lead{margin-top:10px}
@@ -112,13 +114,13 @@ footer p{margin:0}
   nav a{padding:9px 0}
   nav .links{gap:20px;overflow-x:auto;width:100%}
   .hero .wrap{grid-template-columns:1fr;gap:28px;padding-block:44px}
-  .hero img{width:150px;height:150px;border-radius:50%;order:-1}
+  .hero img{width:150px;height:150px;border-radius:50%}
   .split{grid-template-columns:1fr;padding-top:40px}
   .year>h2{position:static}
   .two,.timeline li{grid-template-columns:1fr;gap:2px}
   .two{gap:20px}
   .pair{gap:8px}
-  .lines{opacity:.16}
+  .lines{display:block;left:196px;top:34px;height:170px;transform:none}
   .feature{margin:28px 18px 0;padding:20px}
 }
 @media print{nav,.filters,.toggle,.lines{display:none}.hero,.band{background:none;color:#000}}
