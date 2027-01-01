@@ -126,7 +126,7 @@
 - title: 'Weighted Robin eigenvalue problems and nonlinear elliptic equations with general growth in the gradient'
   authors: 'F. Della Pietra, G. di Blasio, G. Riey'
   year: '2027'
-  journal: 'J. Funct. Anal. 292(6), 111795'
+  journal: 'J. Funct. Anal. 292, 111795'
   doi: '10.1016/j.jfa.2026.111795'
   arxiv: '2512.20192'
   tags: [eigenvalues, Robin conditions, existence and regularity]
@@ -145,7 +145,7 @@
 - title: 'Upper and lower bounds for the first Robin eigenvalue of nonlinear elliptic operators'
   authors: 'R. Barbato, F. Della Pietra'
   year: '2026'
-  journal: 'Potential Analysis 64(3), 49'
+  journal: 'Potential Analysis 64, 49'
   doi: '10.1007/s11118-026-10280-1'
   arxiv: '2410.12565'
   tags: [eigenvalues, Robin conditions]
@@ -175,7 +175,7 @@
 - title: 'Some remarks on optimal insulation with Robin boundary conditions'
   authors: 'F. Della Pietra, F. Oliva'
   year: '2025'
-  journal: 'Calc. Var. Partial Differential Equations 64(5), 151'
+  journal: 'Calc. Var. Partial Differential Equations 64, 151'
   doi: '10.1007/s00526-025-03009-2'
   arxiv: '2409.20155'
   tags: [optimal insulation, Robin conditions, eigenvalues, shape optimization]
@@ -190,7 +190,7 @@
 - title: 'On the first Robin eigenvalue of the Finsler $p$-Laplace operator as $p \to 1$'
   authors: 'R. Barbato, F. Della Pietra, G. Piscitelli'
   year: '2024'
-  journal: 'J. Math. Anal. Appl. 540(2), 128660'
+  journal: 'J. Math. Anal. Appl. 540, 128660'
   doi: '10.1016/j.jmaa.2024.128660'
   arxiv: '2301.01546'
   tags: [eigenvalues, Robin conditions, anisotropic problems]
@@ -215,7 +215,7 @@
 - title: 'Pólya-type estimates for the first Robin eigenvalue of elliptic operators'
   authors: 'F. Della Pietra'
   year: '2024'
-  journal: 'Arch. Math. 123(2), 185–197'
+  journal: 'Arch. Math. 123, 185–197'
   doi: '10.1007/s00013-024-02012-x'
   arxiv: '2402.08474'
   tags: [eigenvalues, Robin conditions]
@@ -283,7 +283,7 @@
 - title: 'On a nonlinear Robin problem with an absorption term on the boundary and $L^1$ data'
   authors: 'F. Della Pietra, F. Oliva, S. Segura de León'
   year: '2024'
-  journal: 'Adv. Nonlinear Anal. 13(1), 20230118'
+  journal: 'Adv. Nonlinear Anal. 13, 20230118'
   doi: '10.1515/anona-2023-0118'
   arxiv: '2303.17232'
   tags: [Robin conditions, existence and regularity]
@@ -303,7 +303,7 @@
 - title: 'Behaviour of solutions to $p$-Laplacian with Robin boundary conditions as $p$ goes to $1$'
   authors: 'F. Della Pietra, F. Oliva, S. Segura de León'
   year: '2024'
-  journal: 'Proc. Roy. Soc. Edinburgh Sect. A 154(1), 105–130'
+  journal: 'Proc. Roy. Soc. Edinburgh Sect. A 154, 105–130'
   doi: '10.1017/prm.2022.92'
   arxiv: '2206.03337'
   tags: [Robin conditions, existence and regularity]
@@ -324,7 +324,7 @@
 - title: 'Motion of level sets by inverse anisotropic mean curvature'
   authors: 'F. Della Pietra, N. Gavitone, C. Xia'
   year: '2023'
-  journal: 'Comm. Anal. Geom. 31(1), 97–118'
+  journal: 'Comm. Anal. Geom. 31, 97–118'
   doi: '10.4310/CAG.2023.V31.N1.A4'
   arxiv: '1804.06639'
   tags: [anisotropic problems]
@@ -333,10 +333,10 @@
     flow, in the spirit of Huisken-Ilmanen. By using approximation method involving
     Finsler-p-Laplacian, we prove the existence and uniqueness of weak solutions.
 
-- title: 'On the behaviour of the first eigenvalue of the $p$-Laplacian with Robin boundary conditions as $p$ goes to $1$'
+- title: 'On the behavior of the first eigenvalue of the $p$-Laplacian with Robin boundary conditions as $p$ goes to $1$'
   authors: 'F. Della Pietra, C. Nitsch, F. Oliva, C. Trombetti'
   year: '2023'
-  journal: 'Adv. Calc. Var. 16(4), 1123–1135'
+  journal: 'Adv. Calc. Var. 16, 1123–1135'
   doi: '10.1515/acv-2021-0085'
   arxiv: '2110.15226'
   tags: [eigenvalues, Robin conditions]
@@ -356,7 +356,7 @@
 - title: 'An optimal insulation problem'
   authors: 'F. Della Pietra, C. Nitsch, C. Trombetti'
   year: '2022'
-  journal: 'Math. Ann. 382(1–2), 745–759'
+  journal: 'Math. Ann. 382, 745–759'
   doi: '10.1007/s00208-020-02058-6'
   arxiv: '2005.11934'
   tags: [optimal insulation, Robin conditions, shape optimization]
@@ -394,7 +394,7 @@
 - title: 'An optimization problem in thermal insulation with Robin boundary conditions'
   authors: 'F. Della Pietra, C. Nitsch, R. Scala, C. Trombetti'
   year: '2021'
-  journal: 'Comm. Partial Differential Equations 46(12), 2288–2304'
+  journal: 'Comm. Partial Differential Equations 46, 2288–2304'
   doi: '10.1080/03605302.2021.1931885'
   arxiv: '2008.02193'
   tags: [optimal insulation, Robin conditions, shape optimization]
@@ -418,7 +418,7 @@
 - title: 'Efficiency and localisation for the first Dirichlet eigenfunction'
   authors: 'M. van den Berg, F. Della Pietra, G. di Blasio, N. Gavitone'
   year: '2021'
-  journal: 'J. Spectr. Theory 11(3), 981–1003'
+  journal: 'J. Spectr. Theory 11, 981–1003'
   doi: '10.4171/JST/363'
   arxiv: '1905.06591'
   tags: [eigenvalues]
@@ -450,7 +450,7 @@
 - title: 'Saturation phenomena for some classes of nonlinear nonlocal eigenvalue problems'
   authors: 'F. Della Pietra, G. Piscitelli'
   year: '2020'
-  journal: 'Atti Accad. Naz. Lincei Rend. Lincei Mat. Appl. 31(1), 131–150'
+  journal: 'Atti Accad. Naz. Lincei Rend. Lincei Mat. Appl. 31, 131–150'
   doi: '10.4171/RLM/883'
   arxiv: '1902.04578'
   tags: [eigenvalues]
@@ -498,7 +498,7 @@
 - title: 'On functionals involving the torsional rigidity related to some classes of nonlinear operators'
   authors: 'F. Della Pietra, N. Gavitone, S. Guarino Lo Bianco'
   year: '2018'
-  journal: 'J. Differential Equations 265(12), 6424–6442'
+  journal: 'J. Differential Equations 265, 6424–6442'
   doi: '10.1016/j.jde.2018.07.030'
   arxiv: '1705.03330'
   tags: [torsional rigidity, anisotropic problems]
@@ -513,7 +513,7 @@
 - title: 'Anisotropic Hardy inequalities'
   authors: 'F. Della Pietra, G. di Blasio, N. Gavitone'
   year: '2018'
-  journal: 'Proc. Roy. Soc. Edinburgh Sect. A 148(3), 483–498'
+  journal: 'Proc. Roy. Soc. Edinburgh Sect. A 148, 483–498'
   doi: '10.1017/S0308210517000336'
   arxiv: '1512.05513'
   tags: [anisotropic problems]
@@ -525,7 +525,7 @@
 - title: 'A sharp weighted anisotropic Poincaré inequality for convex domains'
   authors: 'F. Della Pietra, N. Gavitone, G. Piscitelli'
   year: '2017'
-  journal: 'C. R. Math. Acad. Sci. Paris 355(7), 748–752'
+  journal: 'C. R. Math. Acad. Sci. Paris 355, 748–752'
   doi: '10.1016/j.crma.2017.06.005'
   arxiv: '1704.02653'
   tags: [anisotropic problems]
@@ -533,10 +533,10 @@
     We prove an optimal lower bound for the best constant in a class of weighted anisotropic
     Poincaré inequalities
 
-- title: 'Optimizing the first eigenvalue of some quasilinear operators with respect to the boundary conditions'
+- title: 'Optimizing the first eigenvalue of some quasilinear operators with respect to boundary conditions'
   authors: 'F. Della Pietra, N. Gavitone, H. Kovařík'
   year: '2017'
-  journal: 'ESAIM Control Optim. Calc. Var. 23(4), 1381–1395'
+  journal: 'ESAIM Control Optim. Calc. Var. 23, 1381–1395'
   doi: '10.1051/cocv/2016058'
   arxiv: '1511.03596'
   tags: [eigenvalues, Robin conditions]
@@ -569,7 +569,7 @@
 - title: 'A saturation phenomenon for a nonlinear nonlocal eigenvalue problem'
   authors: 'F. Della Pietra, G. Piscitelli'
   year: '2016'
-  journal: 'NoDEA Nonlinear Differential Equations Appl. 23(6), 62'
+  journal: 'NoDEA Nonlinear Differential Equations Appl. 23, 62'
   doi: '10.1007/s00030-016-0416-8'
   arxiv: '1603.06517'
   tags: [eigenvalues]
@@ -602,7 +602,7 @@
 - title: 'Symmetrization with respect to the anisotropic perimeter and applications'
   authors: 'F. Della Pietra, N. Gavitone'
   year: '2015'
-  journal: 'Math. Ann. 363(3–4), 953–971'
+  journal: 'Math. Ann. 363, 953–971'
   doi: '10.1007/s00208-015-1191-2'
   arxiv: '1410.0504'
   tags: [symmetrization, anisotropic problems]
@@ -616,7 +616,7 @@
 - title: 'Symmetry breaking in a constrained Cheeger type isoperimetric inequality'
   authors: 'B. Brandolini, F. Della Pietra, C. Nitsch, C. Trombetti'
   year: '2015'
-  journal: 'ESAIM Control Optim. Calc. Var. 21(2), 359–371'
+  journal: 'ESAIM Control Optim. Calc. Var. 21, 359–371'
   doi: '10.1051/cocv/2014016'
   arxiv: '1305.6271'
   tags: [shape optimization]
@@ -629,7 +629,7 @@
 - title: 'Some remarks on a shape optimization problem'
   authors: 'F. Della Pietra'
   year: '2014'
-  journal: 'Kodai Math. J. 37(3), 608–619'
+  journal: 'Kodai Math. J. 37, 608–619'
   doi: '10.2996/kmj/1414674612'
   arxiv: '1403.5887'
   tags: [shape optimization]
@@ -645,7 +645,7 @@
 - title: 'Faber-Krahn inequality for anisotropic eigenvalue problems with Robin boundary conditions'
   authors: 'F. Della Pietra, N. Gavitone'
   year: '2014'
-  journal: 'Potential Analysis 41(4), 1147–1166'
+  journal: 'Potential Analysis 41, 1147–1166'
   doi: '10.1007/s11118-014-9412-y'
   arxiv: '1311.3456'
   tags: [eigenvalues, Robin conditions, anisotropic problems]
@@ -658,7 +658,7 @@
 - title: 'Stability results for some fully nonlinear eigenvalue estimates'
   authors: 'F. Della Pietra, N. Gavitone'
   year: '2014'
-  journal: 'Commun. Contemp. Math. 16(5), 1350039'
+  journal: 'Commun. Contemp. Math. 16, 1350039'
   doi: '10.1142/S0219199713500399'
   arxiv: '1302.7252'
   tags: [eigenvalues]
@@ -682,7 +682,7 @@
 - title: 'Upper bounds for the eigenvalues of Hessian equations'
   authors: 'F. Della Pietra, N. Gavitone'
   year: '2014'
-  journal: 'Ann. Mat. Pura Appl. 193(3), 923–938'
+  journal: 'Ann. Mat. Pura Appl. 193, 923–938'
   doi: '10.1007/s10231-012-0307-5'
   arxiv: '1209.0877'
   tags: [eigenvalues]
@@ -693,7 +693,7 @@
 - title: 'Anisotropic elliptic equations with general growth in the gradient and Hardy-type potentials'
   authors: 'F. Della Pietra, N. Gavitone'
   year: '2013'
-  journal: 'J. Differential Equations 255(11), 3788–3810'
+  journal: 'J. Differential Equations 255, 3788–3810'
   doi: '10.1016/j.jde.2013.07.019'
   arxiv: '1209.0928'
   tags: [anisotropic problems, existence and regularity, symmetrization]
@@ -706,14 +706,14 @@
 - title: 'Anisotropic elliptic problems involving Hardy-type potentials'
   authors: 'F. Della Pietra, N. Gavitone'
   year: '2013'
-  journal: 'J. Math. Anal. Appl. 397(2), 800–813'
+  journal: 'J. Math. Anal. Appl. 397, 800–813'
   doi: '10.1016/j.jmaa.2012.08.008'
   tags: [anisotropic problems, existence and regularity]
 
 - title: 'The relative isoperimetric inequality in the plane: the anisotropic case'
   authors: 'F. Della Pietra, N. Gavitone'
   year: '2013'
-  journal: 'J. Convex Anal. 20(1), 157–180'
+  journal: 'J. Convex Anal. 20, 157–180'
   link: 'https://www.heldermann.de/JCA/JCA20/JCA201/jca20010.htm'
   arxiv: '1209.0917'
   tags: [anisotropic problems]
@@ -725,14 +725,14 @@
 - title: 'Symmetrization for Neumann anisotropic problems and related questions'
   authors: 'F. Della Pietra, N. Gavitone'
   year: '2012'
-  journal: 'Adv. Nonlinear Stud. 12(2), 219–235'
+  journal: 'Adv. Nonlinear Stud. 12, 219–235'
   doi: '10.1515/ans-2012-0203'
   tags: [symmetrization, anisotropic problems]
 
 - title: 'Breaking of resonance for elliptic problems with strong degeneration at infinity'
   authors: 'F. Della Pietra, I. Peral'
   year: '2011'
-  journal: 'Commun. Pure Appl. Anal. 10(2), 593–612'
+  journal: 'Commun. Pure Appl. Anal. 10, 593–612'
   doi: '10.3934/cpaa.2011.10.593'
   tags: [existence and regularity]
 
@@ -746,14 +746,14 @@
 - title: 'Existence and comparison results for non-uniformly parabolic problems'
   authors: 'F. Della Pietra, G. di Blasio'
   year: '2010'
-  journal: 'Mediterr. J. Math. 7(3), 323–340'
+  journal: 'Mediterr. J. Math. 7, 323–340'
   doi: '10.1007/s00009-010-0066-8'
   tags: [existence and regularity, symmetrization]
 
 - title: 'Existence results for nonlinear elliptic problems with unbounded coefficients'
   authors: 'F. Della Pietra, G. di Blasio'
   year: '2009'
-  journal: 'Nonlinear Anal. 71(1–2), 72–87'
+  journal: 'Nonlinear Anal. 71, 72–87'
   doi: '10.1016/j.na.2008.10.047'
   tags: [existence and regularity]
 
@@ -766,7 +766,7 @@
 - title: 'Existence results for non-uniformly elliptic equations with general growth in the gradient'
   authors: 'F. Della Pietra'
   year: '2008'
-  journal: 'Differential Integral Equations 21(9–10), 821–836'
+  journal: 'Differential Integral Equations 21, 821–836'
   doi: '10.57262/die/1356038587'
   tags: [existence and regularity]
 
