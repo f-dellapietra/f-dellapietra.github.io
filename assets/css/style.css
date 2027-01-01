@@ -97,7 +97,6 @@ summary{font:500 15px var(--sans);color:var(--accent);cursor:pointer;padding:8px
 .rearr{margin-block:44px 0}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .pair svg{width:100%;fill:var(--accent);fill-opacity:.085;stroke:var(--accent);stroke-width:.7;stroke-opacity:.8}
-#morph-s{display:block;width:min(320px,70%);margin:18px auto 0;accent-color:var(--accent);height:28px;cursor:pointer}
 .themes{margin:24px 0 0}
 .themes>div{display:grid;grid-template-columns:minmax(0,1fr) 176px;gap:0 32px;align-items:center;border-top:1px solid var(--line);padding:14px 0}
 .themes dt{font-weight:600;font-size:19px;align-self:end}
