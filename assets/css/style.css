@@ -85,7 +85,6 @@ main{padding-bottom:56px}
 .rearr{margin-block:44px 0}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .pair svg{width:100%;fill:var(--accent);fill-opacity:.085;stroke:var(--accent);stroke-width:.7;stroke-opacity:.8}
-.rearr figcaption{font-size:17px;color:var(--muted);max-width:78ch;margin:14px auto 0}
 .themes{margin:24px 0 0}
 .themes dt{font-weight:600;font-size:19px;border-top:1px solid var(--line);padding-top:14px}
 .themes dd{margin:2px 0 16px}.themes dd a{font:500 14px var(--sans);margin-left:6px}
