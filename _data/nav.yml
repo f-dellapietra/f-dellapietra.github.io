@@ -1,5 +1,6 @@
 - {title: Home, file: index.html}
 - {title: Research, file: research.html}
 - {title: Publications, file: publications.html}
+- {title: Talks, file: talks.html}
 - {title: Teaching, file: teaching.html}
 - {title: Outreach, file: outreach.html}

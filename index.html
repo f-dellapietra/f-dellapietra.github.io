@@ -23,6 +23,11 @@ math: true
   </div>
 </section>
 
+{% assign all = site.data.talks.conferences | concat: site.data.talks.seminars %}{% assign next = all | where: 'upcoming', true | last %}{% if next %}<section class="wrap split">
+  <h2>Next talk</h2>
+  <div>{% include talk.html t=next year=true %}</div>
+</section>
+{% endif %}
 <section class="wrap split">
   <h2>Latest papers</h2>
   <div>

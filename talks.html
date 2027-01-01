@@ -1,0 +1,20 @@
+---
+layout: default
+title: Talks
+description: Conference talks and seminars of Francesco Della Pietra.
+math: true
+recent: 2022
+---
+{% assign all = site.data.talks.conferences | concat: site.data.talks.seminars %}{% assign next = all | where: 'upcoming', true %}
+<div class="wrap">
+{% if next.size > 0 %}<section class="split"><h2>Upcoming</h2><div>{% for t in next %}{% include talk.html t=t year=true %}{% endfor %}</div></section>{% endif %}
+{% assign groups = site.data.talks.conferences | group_by: 'year' %}{% assign earlier = 0 %}
+<h2 class="part">Conferences</h2>
+{% for g in groups %}{% assign y = g.name | plus: 0 %}{% if y >= page.recent %}<section class="year split"><h2>{{ g.name }}</h2><div>{% for t in g.items %}{% unless t.upcoming %}{% include talk.html t=t %}{% endunless %}{% endfor %}</div></section>
+{% else %}{% assign earlier = earlier | plus: g.size %}{% endif %}{% endfor %}
+<details><summary>Show earlier conferences ({{ earlier }})</summary>
+{% for g in groups %}{% assign y = g.name | plus: 0 %}{% if y < page.recent %}<section class="year split"><h2>{{ g.name }}</h2><div>{% for t in g.items %}{% include talk.html t=t %}{% endfor %}</div></section>
+{% endif %}{% endfor %}</details>
+<h2 class="part">Seminars</h2>
+<section class="split"><div class="full">{% for t in site.data.talks.seminars %}{% unless t.upcoming %}{% include talk.html t=t year=true %}{% endunless %}{% endfor %}</div></section>
+</div>

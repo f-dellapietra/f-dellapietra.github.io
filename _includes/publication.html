@@ -4,6 +4,7 @@
 <p class="venue">{% if p.journal %}{{ p.journal | escape }}{% else %}Preprint{% endif %}</p>
 <p class="refs">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">Journal</a>{% elsif p.link %}<a href="{{ p.link | escape }}">Journal</a>{% endif %}{% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</p>
 {% if include.full %}{% if p.tags.size > 0 %}<p class="tags">{% for t in p.tags %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
-{% if p.abstract %}<button type="button" class="toggle" aria-expanded="false" aria-controls="abs-{{ include.number }}">Show abstract</button>
-<div class="abstract" id="abs-{{ include.number }}" hidden>{{ p.abstract | escape }}</div>{% endif %}{% endif %}
+<div class="actions">{% if p.abstract %}<button type="button" class="toggle" aria-expanded="false" aria-controls="abs-{{ include.number }}">Show abstract</button>{% endif %}<button type="button" class="toggle" data-bib aria-expanded="false" aria-controls="bib-{{ include.number }}">BibTeX</button></div>
+{% if p.abstract %}<div class="abstract" id="abs-{{ include.number }}" hidden>{{ p.abstract | escape }}</div>{% endif %}
+<div class="bib" id="bib-{{ include.number }}" data-pub="{{ p.title | escape }}|||{{ p.authors | escape }}|||{{ p.year }}|||{{ p.journal | escape }}|||{{ p.doi }}|||{{ p.arxiv }}|||{{ p.link | escape }}" hidden><pre></pre><button type="button" class="copy">Copy</button></div>{% endif %}
 </article>

@@ -7,9 +7,10 @@ math: true
 ---
 <figure class="wrap rearr">
   <div class="pair">
-    <svg viewBox="-135 -108 270 216" role="img" aria-label="Level sets of the first Dirichlet eigenfunction of a planar domain">{% include levels-domain.svg %}</svg>
+    <svg id="morph" viewBox="-135 -108 270 216" role="img" aria-label="Level sets of the first Dirichlet eigenfunction of a planar domain">{% include levels-domain.svg %}</svg>
     <svg viewBox="-135 -108 270 216" role="img" aria-label="Level sets of its Schwarz rearrangement: concentric discs of the same areas">{% include levels-ball.svg %}</svg>
   </div>
+  <input id="morph-s" type="range" min="0" max="1" step="0.005" value="0" aria-label="Deform the domain into the disc, keeping the area of every level set" hidden>
 </figure>
 
 <section class="wrap split">
@@ -43,3 +44,5 @@ math: true
   <h2>Research group</h2>
   <div><p><a href="https://matterofshapes.github.io/">Matter of Shapes</a>, the research group in Naples.</p></div>
 </section>
+<script src="assets/js/levels-data.js"></script>
+<script src="assets/js/morph.js"></script>

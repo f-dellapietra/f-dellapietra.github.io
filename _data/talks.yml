@@ -1,0 +1,238 @@
+# Talks, newest first within each list. LaTeX goes between $...$.
+# For a future talk add "upcoming: true": it is shown at the top of the page and on
+# the home page. Delete that line when the talk is over.
+
+conferences:
+- title: 'Maximization of the efficiency of the first Dirichlet eigenfunction and improved eigenvalue inequalities'
+  event: 'Dynamics, stability, and qualitative properties in nonlinear PDEs'
+  place: 'Maratea'
+  date: '29 September – 2 October'
+  year: 2026
+- title: 'Nonlinear elliptic problems with quadratic gradient growth and singular Robin eigenvalues'
+  event: 'AIMS Conference'
+  place: 'Athens'
+  date: '6–10 July'
+  year: 2026
+- title: 'Nonlinear elliptic equations with quadratic gradient growth and singular Robin eigenvalue problems'
+  event: 'International Conference on Elliptic and Parabolic Problems'
+  place: 'Gaeta'
+  date: '25–29 May'
+  year: 2026
+- title: 'Weighted Robin eigenvalue problems and nonlinear elliptic equations with quadratic growth in the gradient'
+  event: 'ICMC Summer Meeting on Differential Equations'
+  place: 'São Carlos, Brazil'
+  date: '2–4 February'
+  year: 2026
+- title: 'Optimization problems in models for heat transfer'
+  event: 'Geometric Analysis and PDEs in Sorrento'
+  place: 'Sorrento'
+  date: '2–3 December'
+  year: 2024
+- title: 'Upper and lower bounds for the first Robin eigenvalue of nonlinear elliptic operators'
+  event: 'Recent Advances in Nonlinear PDEs and Applications'
+  place: 'Paestum'
+  date: '12–14 September'
+  year: 2024
+- title: 'On a nonlinear Robin problem with an absorption term on the boundary'
+  event: 'International Conference on Elliptic and Parabolic Problems'
+  place: 'Gaeta'
+  date: '20–24 May'
+  year: 2024
+- title: 'On the first Robin eigenvalue of nonlinear elliptic operators'
+  event: 'Nonlinear Analysis Days'
+  place: 'Turin'
+  date: '29–30 April'
+  year: 2024
+- title: 'Optimal estimates for the first Robin eigenvalue of the $p$-Laplacian'
+  event: 'Three days on Regularity Results for Variational Problems and PDEs'
+  place: 'Modena'
+  date: '22–24 February'
+  year: 2024
+- title: 'Sharp estimates for the first Robin eigenvalue of nonlinear elliptic operators'
+  event: 'Shape optimization, Isoperimetric and Functional Inequalities'
+  place: 'Levico'
+  date: '17–22 September'
+  year: 2023
+- title: 'Sharp estimates for the first Robin eigenvalue of nonlinear elliptic operators'
+  event: 'Lecce-Napoli-Salerno Meeting: PDEs and their applications'
+  place: 'Montoro'
+  date: '1–2 February'
+  year: 2023
+- title: 'On the behaviour of the first eigenvalue of the $p$-Laplacian with Robin boundary conditions as $p$ goes to $1$'
+  event: 'Shape Optimisation and Geometric Spectral Theory, ICMS'
+  place: 'Edinburgh'
+  date: '19–23 September'
+  year: 2022
+- title: 'Sharp estimates for the first eigenvalue of the Robin $p$-Laplacian as $p$ goes to $1$'
+  event: 'Analysis in Tatra'
+  place: 'Małe Ciche, Poland'
+  date: '7–11 September'
+  year: 2022
+- title: 'On the first Robin eigenvalue of the $p$-Laplacian as $p$ goes to $1$'
+  event: 'CEDyA 2022'
+  place: 'Zaragoza'
+  date: '18–22 July'
+  year: 2022
+- title: 'Sharp estimates for the first Robin eigenvalue of nonlinear elliptic operators'
+  event: 'Nonlinear PDEs 2022'
+  place: 'Valencia'
+  date: '21–22 June'
+  year: 2022
+- title: 'On some Robin problems driven by $p$-Laplacian as $p$ tends to $1$'
+  event: 'Congrès National d’Analyse Numérique, SMAI'
+  place: 'Évian-les-Bains'
+  date: '17 June'
+  year: 2022
+- title: 'On the behaviour of the first eigenvalue of the $p$-Laplacian with Robin boundary conditions as $p$ goes to $1$'
+  event: 'PDE’s in presence in Rome'
+  place: 'Rome'
+  date: '16–18 February'
+  year: 2022
+- title: 'Some optimization problems in thermal insulation'
+  event: 'Nonlinear PDEs in Salerno'
+  place: 'Fisciano'
+  date: '3–4 November'
+  year: 2021
+- title: 'An optimization problem in thermal insulation with Robin boundary conditions'
+  event: 'SIMAI National Congress'
+  place: 'Parma'
+  date: '30 August – 1 September'
+  year: 2021
+- title: 'Shape optimization and isoperimetric inequalities'
+  event: 'Recent Advances in Analysis and Control'
+  place: 'FAU Erlangen-Nürnberg'
+  date: '30 April'
+  year: 2021
+- title: 'An optimization problem in thermal insulation'
+  event: 'Shape Optimization and Isoperimetric and Functional Inequalities'
+  place: 'Levico'
+  date: '23–27 September'
+  year: 2019
+- title: 'Shape optimization for a thermal insulation problem'
+  event: 'XXI UMI Congress'
+  place: 'Pavia'
+  date: '2–7 September'
+  year: 2019
+- title: 'An optimization problem in thermal insulation'
+  event: '12th International ISAAC Congress'
+  place: 'Aveiro'
+  date: '29 July – 2 August'
+  year: 2019
+- title: 'Symmetrization with respect to mixed volumes'
+  event: 'International Conference on Elliptic and Parabolic Problems'
+  place: 'Gaeta'
+  date: '20–24 May'
+  year: 2019
+- title: 'Shape optimization for a thermal insulation problem'
+  event: 'Research Day'
+  place: 'Naples'
+  date: '20 December'
+  year: 2018
+- title: 'Optimization problems related to some anisotropic operators'
+  event: 'Topics in Nonlinear Analysis: Calculus of Variations and PDEs'
+  place: 'Lisbon'
+  date: '10–12 October'
+  year: 2018
+- title: 'Optimization problems related to some anisotropic operators'
+  event: 'Eigenvalues and Inequalities, Institut Mittag-Leffler'
+  place: 'Stockholm'
+  date: '14–18 May'
+  year: 2018
+- title: 'On functionals involving the torsional rigidity related to some classes of nonlinear operators'
+  event: 'Recent advances in PDEs'
+  place: 'Naples'
+  date: '12–14 July'
+  year: 2017
+- title: 'Optimization problems related to some anisotropic operators'
+  event: 'International Conference on Elliptic and Parabolic Problems'
+  place: 'Gaeta'
+  date: '22–26 May'
+  year: 2017
+- title: 'Anisotropic Hardy inequalities'
+  event: 'PDEs and Related Analytic-Geometric Inequalities'
+  place: 'Milan'
+  date: '17–18 February'
+  year: 2017
+- title: 'Symmetry and asymmetry results for some classes of nonlinear eigenvalue problems'
+  event: 'PDEs and Related Topics'
+  place: 'Alghero'
+  date: '12–16 September'
+  year: 2016
+- title: 'Optimization of the first eigenvalue of the $p$-Laplacian with respect to boundary conditions'
+  event: 'GNAMPA Scientific Conference'
+  place: 'Montecatini Terme'
+  date: '20–23 June'
+  year: 2016
+- title: 'Optimization of the first eigenvalue of some quasilinear operators with respect to boundary conditions'
+  event: 'Analytic-Geometric Properties of PDE Solutions'
+  place: 'Naples'
+  date: '25–27 January'
+  year: 2016
+- title: 'Faber-Krahn inequality for eigenvalues of anisotropic operators with Robin conditions'
+  event: 'XX UMI Congress'
+  place: 'Siena'
+  date: '7–12 September'
+  year: 2015
+- title: 'Boundary blow up for nonlinear elliptic equations involving a Finsler Laplacian'
+  event: 'International Conference on Nonlinear Operators, Differential Equations and Applications'
+  place: 'Cluj-Napoca'
+  date: '14–17 June'
+  year: 2015
+- title: 'Symmetry breaking in constrained Cheeger type isoperimetric inequalities'
+  event: '3rd Italian-Japanese Workshop on Geometric Properties for Parabolic and Elliptic PDE’s'
+  place: 'Tokyo'
+  date: '2–6 September'
+  year: 2013
+- title: 'Symmetry breaking in constrained Cheeger type isoperimetric inequality'
+  event: 'Minicourses in Mathematical Analysis'
+  place: 'Padua'
+  date: '10–14 June'
+  year: 2013
+- title: 'Upper estimates for eigenvalues of some nonlinear operators'
+  event: '1st Weekend on Variational Methods and Differential Equations'
+  place: 'Catania'
+  date: '5–6 October'
+  year: 2012
+- title: 'Strongly degenerate elliptic problems at infinity'
+  event: 'XIX UMI Congress'
+  place: 'Bologna'
+  date: '12–17 September'
+  year: 2011
+- title: 'Non-uniformly elliptic equations with general growth in the gradient'
+  event: 'Convexity and Geometric Inequalities'
+  place: 'Florence'
+  date: '26–27 January'
+  year: 2007
+
+seminars:
+- title: 'Maximization of the efficiency of the first Dirichlet eigenfunction and improved eigenvalue inequalities'
+  event: 'Università della Campania “L. Vanvitelli”'
+  place: 'Caserta'
+  date: '3 November'
+  year: 2026
+- title: 'Shape optimization problems in models for heat transmission'
+  event: 'Sapienza University of Rome'
+  place: 'Rome'
+  date: '30 May'
+  year: 2024
+- title: 'Optimal estimates for the first Robin eigenvalue of nonlinear elliptic operators'
+  event: 'University of Calabria'
+  place: 'Rende'
+  date: '24–25 January'
+  year: 2024
+- title: 'Some optimization problems in thermal insulation'
+  event: 'Sapienza University of Rome'
+  place: 'Rome'
+  date: '15–17 February'
+  year: 2023
+- title: 'Optimization of the first eigenvalue of some quasilinear operators with respect to boundary conditions'
+  event: 'University of Bristol'
+  place: 'Bristol'
+  date: '15–20 October'
+  year: 2018
+- title: 'Symmetry and symmetry breaking results for nonlinear eigenvalue problems'
+  event: 'Xiamen University'
+  place: 'Xiamen'
+  date: '8–23 October'
+  year: 2016
+
